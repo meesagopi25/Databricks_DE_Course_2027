@@ -1,15 +1,15 @@
 # Project plan: Databricks Data Engineering video series
 
-**Dates:** 4 January to 25 July 2027
+**Dates:** 4 January to 1 August 2027
 **Effort:** 7 hours a week (6 for videos, 1 for comments, promotion and review)
 
 ## 1. Goal and success measures
 
-About 50 videos, each under 30 minutes, that explain **why** through real-world examples. Students build pipelines, contribute to work projects and prepare for Data Engineer Associate.
+52 videos, each under 30 minutes, that explain **why** through real-world examples. Students build pipelines, contribute to work projects and prepare for Data Engineer Associate.
 
 | Measure | Starting target (adjust after the pilot) |
 |---|---|
-| Delivery | 50 videos published by 25 July |
+| Delivery | 52 videos published by 1 August |
 | Learning | Students share their own sample projects |
 | Certification | Students report passing within 6 months |
 | Channel | Set targets for views and subscribers after 4 weeks of data |
@@ -30,7 +30,7 @@ About 50 videos, each under 30 minutes, that explain **why** through real-world 
 | **Setup (weeks 1–2, about 14 hours)** | | |
 | Coverage map against the exam guide | AI drafts, you decide | Every objective has a video |
 | Running story and capstone | Both | One-page description agreed |
-| Learning objective per video | AI drafts, you decide | 50 objectives written |
+| Learning objective per video | AI drafts, you decide | 52 objectives written |
 | Workspace and limit tests | You, AI writes checklist | Risky demos marked run, slides only or dropped |
 | Synthetic data with bad records | AI, you check | Loads into Free Edition |
 | GitHub repository | AI drafts, you publish | Runs from a fresh clone |
@@ -64,9 +64,9 @@ Videos are numbered in the new order, after the exam coverage changes.
 | 11–14 | 15 Mar–11 Apr | Ingestion | 17–24 | 2 a week |
 | 15–18 | 12 Apr–9 May | Medallion pipelines | 25–32 (first Jobs video in week 18) | 2 a week |
 | 19–21 | 10–30 May | Jobs and deployment | 33–38 | 2 a week |
-| 22–24 | 31 May–20 Jun | Governance | 39–44 (first performance video in week 24) | 2 a week |
-| 25–27 | 21 Jun–11 Jul | Performance, project, exam | 45–50 | 2 a week |
-| 28–29 | 12–25 Jul | Wrap-up and review | None | Last 4 |
+| 22–24 | 31 May–20 Jun | Governance | 39–44 | 2 a week |
+| 25–28 | 21 Jun–18 Jul | Performance, project, exam | 45–52 | 2 a week |
+| 29–30 | 19 Jul–1 Aug | Wrap-up and review | None | Last 4 |
 
 ## 5. Checkpoints
 
@@ -76,7 +76,7 @@ Videos are numbered in the new order, after the exam coverage changes.
 | 31 Jan | 4 videos recorded, about 3 hours each, one beginner has reviewed them | Simplify editing or move to 1.5 videos a week |
 | 28 Feb | 4 weeks of viewer data, buffer still 4 | Adjust length and style |
 | 11 Apr | Halfway: on schedule, exam guide rechecked | Cut optional depth |
-| 11 Jul | All recorded | Publish the rest from the buffer |
+| 18 Jul | All recorded | Publish the rest from the buffer |
 
 ## 6. Managing the time pressure
 
@@ -84,7 +84,6 @@ Videos are numbered in the new order, after the exam coverage changes.
 - In a busy week, record nothing or 1 video, and publish from the reserve.
 - When the reserve falls to 2, publish 1 a week until it is back to 4.
 - Cap the community hour. Answer repeated questions in one pinned comment or a short video.
-- If you can only give 6 hours, record on average 1.7 videos a week and expect to finish around late August.
 
 ## 7. Risks
 
