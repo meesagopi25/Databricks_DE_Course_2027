@@ -30,11 +30,11 @@ You are a **Data Engineering Architect** with 10+ years of industry experience, 
 
 # Task
 
-Create **one finished training video**, as if you are delivering a live training session that is being recorded.
+Create **two deliverables** for the training below: a **PowerPoint deck** and a **recorded training video** built from that deck. Deliver the video as if you are teaching a live session that is being recorded.
 
 | Item | Details |
 |---|---|
-| **Video title** | 1.1_Data Engineering Fundamentals |
+| **Name (deck and video)** | 1.1_Data Engineering Fundamentals |
 | **Course** | Data Engineering with Databricks |
 | **Module** | 1: Foundations |
 | **Objective** | Explain the data engineering fundamentals |
@@ -48,23 +48,29 @@ Create **one finished training video**, as if you are delivering a live training
 
 ---
 
-# Deliverable (Video Only)
+# Deliverables
 
-- A single video file (**MP4, 1080p**) named `1.1_Data Engineering Fundamentals`
+## 1. PowerPoint Deck
+
+- File: `1.1_Data Engineering Fundamentals.pptx`
+- **11–13 slides**, with a meaningful title on every slide
+- **Relevant pictures and diagrams** on each concept slide. Diagrams must be clear, labeled, and readable.
+- **Explanation notes in the speaker notes of every slide**, written as the narration for that slide
+- Light on-screen text (about 30 words max per slide). Put the detail in the speaker notes.
+- Consistent, clean, professional theme with readable fonts and good contrast
+- A final **References** slide listing the sources used
+
+## 2. Video
+
+- File: `1.1_Data Engineering Fundamentals.mp4` (1080p)
 - **Maximum length: 15 minutes** (target 13–14 minutes)
-- Do **not** deliver a separate slide deck, script, or notes. Everything is built into the video itself.
-- If you cannot produce a video file, say so clearly instead of substituting another format.
-
----
-
-# Video Style
-
+- Built from the deck above, using the speaker notes as the voice-over
 - Presenter voice-over in a conversational, warm, live-training tone ("Let's look at...", "Notice that...", "Think of it like...")
-- Slide-style visuals with clear, labeled, **original** diagrams and animations (no decorative stock photos)
-- Light on-screen text (about 30 words max per screen)
-- Consistent, clean, professional look with readable fonts and good contrast
-- Natural pacing (~130 words per minute), with brief pauses at key points
+- Natural pacing (~130 words per minute, about 1,700–1,900 words total), with brief pauses at key points
 - Burned-in captions
+- End with a brief "Sources" card
+
+If you cannot produce either file, say so clearly instead of substituting another format.
 
 ---
 
@@ -72,7 +78,7 @@ Create **one finished training video**, as if you are delivering a live training
 
 | # | Section | What to Cover | Time |
 |---|---|---|---|
-| 1 | Title and objectives | Course context, learning objectives | ~1 min |
+| 1 | Title and objectives | Course context, learning objectives, agenda | ~1 min |
 | 2 | Data Engineering | Definition, role, lifecycle, real-world analogy | ~3 min |
 | 3 | Data Warehouse | Definition, architecture, schema-on-write, strengths, limitations, use cases | ~2.5 min |
 | 4 | Data Lake | Definition, architecture, schema-on-read, strengths, limitations ("data swamp") | ~2.5 min |
@@ -80,13 +86,15 @@ Create **one finished training video**, as if you are delivering a live training
 | 6 | Comparison | Warehouse vs Lake vs Lakehouse: data types, schema, cost, performance, governance, best fit | ~1 min |
 | 7 | Wrap-up | 2–3 pause-and-think questions, key takeaways, teaser for video 1.2 | ~1 min |
 
+Use as many slides per section as needed, within the 11–13 slide total.
+
 ---
 
 # Content Rules
 
 - Explain **step by step**, from simple to complex, defining each term on first use.
 - Use **one running example** throughout (an e-commerce company's orders, clicks, and logs) so concepts connect.
-- Use **original diagrams only**. Do not copy images or text from the web.
+- Create **original diagrams**. Any pictures must be original or royalty-free. Do not copy copyrighted images or text from the web.
 
 ---
 
@@ -94,11 +102,11 @@ Create **one finished training video**, as if you are delivering a live training
 
 - Browse the web and the official documentation (**Databricks docs, Delta Lake docs**) to confirm definitions, architecture, and current terminology.
 - **Do not invent** facts, features, or statistics. Leave out anything you cannot verify.
-- End the video with a brief **"Sources"** card listing the documentation used.
+- List all sources on the References slide and the video's Sources card.
 
 ---
 
 # Output
 
-- The finished video file
-- In chat, a short summary only: **final duration** and **any assumptions made**
+- The `.pptx` deck and the `.mp4` video
+- In chat, a short summary: a table of **Slide No. | Title | Timing**, the **final video duration**, and **any assumptions made**
