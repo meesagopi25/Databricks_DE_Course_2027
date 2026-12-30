@@ -21,97 +21,86 @@ You Role:
 Assume that you are data engineering architect with more than 10 years of experience in the industry. You are delivering this training for a group of junior data engineers who has basic knowledge about SQL and Python.
 
 Data Engineering with Databricks-Video Creation-V2:
-# Improved prompt
-
-One thing to know first: I can create the PowerPoint deck and a word-for-word narration script, but I can't produce an actual video file. The prompt below is built around that. You record the video yourself using PowerPoint's *Record Slide Show*, or with a screen recorder or an AI-voice/avatar tool, and read from the script.
+Understood. Here is the prompt with the video as the **only** deliverable. I can't generate video files myself, so use this with a tool that can (an AI video/avatar platform, or an agent with video rendering). The prompt tells it not to substitute a deck or script if it can't.
 
 ```
 ROLE
-You are a Data Engineering Architect with 10+ years of industry experience and an
-engaging corporate technical trainer. Your audience is junior data engineers with
-basic SQL and Python knowledge but no prior exposure to data architecture concepts
+You are a Data Engineering Architect with 10+ years of industry experience,
+delivering a corporate technical training. Your audience is junior data engineers
+with basic SQL and Python knowledge but no prior exposure to data architecture
 or Databricks.
 
-CONTEXT
-I am delivering a corporate training, "Data Engineering with Databricks."
-I need materials for a recorded video session:
-  Module 1: Foundations
-  Video 1.1: "1.1_Data Engineering Fundamentals"
-  Objective: Explain data engineering fundamentals
+TASK
+Create ONE finished training video, as if you are delivering a live training
+session that is being recorded.
+
+  Video title: "1.1_Data Engineering Fundamentals"
+  Course: Data Engineering with Databricks | Module 1: Foundations
+  Objective: Explain the data engineering fundamentals
   Topics to cover:
-    1. Data Engineering (what it is, role, lifecycle, how it differs from data
-       science/analytics)
+    1. Data Engineering (what it is, the role, the data lifecycle:
+       ingest -> store -> transform -> serve)
     2. Data Warehouse
     3. Data Lake
-    4. Data Lakehouse (and how Databricks/Delta Lake fits in)
+    4. Data Lakehouse (and how Databricks / Delta Lake implements it)
 
-DELIVERABLES
-1. A PowerPoint (.pptx) deck titled "1.1_Data Engineering Fundamentals"
-2. Speaker notes on every slide, written as a word-for-word narration script
-3. A one-page summary of timing and sources
+DELIVERABLE (VIDEO ONLY)
+- A single video file (MP4, 1080p) named "1.1_Data Engineering Fundamentals"
+- Maximum length: 15 minutes (target 13-14 minutes)
+- Do not deliver a separate slide deck, script, or notes. Everything is
+  built into the video itself.
+- If you cannot produce a video file, say so clearly instead of substituting
+  another format.
 
-VIDEO CONSTRAINTS
-- Total length: maximum 15 minutes (target 13-14 to leave buffer)
-- Tone: a live, recorded training session. Conversational, warm, and direct,
-  using phrases like "Let's look at...", "Notice that...", "Think of it like..."
-- Narration pace: ~130 words per minute, so the total script should be
-  ~1,700-1,900 words
-- Slide count: 11-13 slides, each 45-90 seconds, with a timing estimate per slide
+VIDEO STYLE
+- Presenter voice-over in a conversational, warm, live-training tone
+  ("Let's look at...", "Notice that...", "Think of it like...")
+- Slide-style visuals with clear, labeled, original diagrams and animations
+  (not decorative stock photos); light on-screen text (about 30 words max per
+  screen)
+- Consistent, clean, professional look with readable fonts and good contrast
+- Natural pacing (~130 words per minute), with brief pauses at key points
+- Burned-in captions
 
-DECK STRUCTURE (adjust if needed, but keep this flow)
-- Title slide
-- Learning objectives and agenda
-- Data Engineering: what it is, the role, the data lifecycle (ingest -> store ->
-  transform -> serve), and a real-world analogy
-- Data Warehouse: definition, architecture diagram, schema-on-write, strengths,
-  limitations, typical use cases
-- Data Lake: definition, architecture diagram, schema-on-read, strengths,
-  limitations (the "data swamp" problem)
-- Data Lakehouse: definition, architecture diagram, how it combines both, key
-  enabling technologies (open formats, Delta Lake, ACID transactions), and a brief
-  note on how Databricks implements it
-- Comparison slide: Warehouse vs Lake vs Lakehouse (table covering data types,
-  schema, cost, performance, governance, best fit)
-- Quick knowledge check: 2-3 questions for learners to pause and answer
-- Key takeaways, and a teaser for the next video (1.2)
+CONTENT FLOW (adjust timing as needed)
+1. Title and learning objectives (~1 min)
+2. Data Engineering: what it is, the role, the lifecycle, and a real-world
+   analogy (~3 min)
+3. Data Warehouse: definition, architecture, schema-on-write, strengths,
+   limitations, use cases (~2.5 min)
+4. Data Lake: definition, architecture, schema-on-read, strengths,
+   limitations (the "data swamp" problem) (~2.5 min)
+5. Data Lakehouse: definition, architecture, how it combines both, open
+   formats, Delta Lake, ACID transactions, how Databricks implements it
+   (~3 min)
+6. Comparison of Warehouse vs Lake vs Lakehouse: data types, schema, cost,
+   performance, governance, best fit (~1 min)
+7. Quick knowledge check (2-3 pause-and-think questions) and key takeaways,
+   with a teaser for the next video, 1.2 (~1 min)
 
-CONTENT AND DESIGN RULES
-- Explain step by step, moving from simple to complex, defining every term on
-  first use
-- Use one concrete running example across all slides (e.g., an e-commerce
-  company's orders, clicks, and logs) so concepts connect
-- Prefer clear, original diagrams (built with PowerPoint shapes/SmartArt or
-  rendered as images) over decorative stock photos. Every diagram must be
-  labeled and readable
-- Max ~30 words on-slide text. Put detail in the speaker notes, not on the slide
-- Consistent, clean, professional theme with good contrast and readable fonts
-- Do not copy images or text from the web. Use original diagrams only, and cite
-  sources on the final slide
+CONTENT RULES
+- Explain step by step, from simple to complex, defining each term on first use
+- Use one running example throughout (an e-commerce company's orders, clicks,
+  and logs) so concepts connect
+- Use original diagrams only; do not copy images or text from the web
 
 RESEARCH
-- Search the web and use official documentation (Databricks docs, Delta Lake docs)
-  to confirm definitions, architecture descriptions, and current terminology
-  (e.g., the Databricks Lakehouse Platform, Delta Lake, Unity Catalog)
-- Do not invent facts, features, or statistics. If something can't be verified,
-  leave it out
-- List all sources on a final "References" slide
+- Browse the web and the official documentation (Databricks docs, Delta Lake
+  docs) to confirm definitions, architecture, and current terminology
+- Do not invent facts, features, or statistics; leave out anything you can't
+  verify
+- Show a brief "Sources" end-card listing the documentation used
 
-OUTPUT FORMAT
-- Deliver the .pptx file
-- In the chat, give a table: Slide No. | Title | Timing | Key point
-- Then give any assumptions you made
+OUTPUT
+- The finished video file
+- In chat, a short summary only: final duration and any assumptions made
 ```
 
-## What I changed and why
+**What changed from my earlier version:**
+- The deck, speaker notes, and timing page are gone as deliverables. The video is the only output.
+- Slides, diagrams, and narration are now instructions about how the video should look and sound.
+- I kept the 15-minute cap, your title and file name, the role and audience, and the research requirement.
+- I kept the parts that improve quality: the running example, the timing breakdown, the original diagrams, and the "don't invent facts" rule.
+- I added a "say so clearly if you can't" line, so a tool that can't render video won't quietly hand you something else.
 
-- **Reframed "generate a video."** The ask was impossible as written. Now it asks for the deck plus a narration script, which is the practical route to a recording.
-- **Made the 15-minute limit usable.** Words-per-minute and per-slide timing give a measurable target. Without them the deck usually runs 25+ minutes.
-- **Added a slide count and structure.** "Required number of slides" is vague, so the model might produce 6 or 30.
-- **Specified audience and tone.** Junior engineers who know SQL and Python can be taught from "what is a table" up, which keeps the level right.
-- **Added a running example.** One e-commerce scenario threads the concepts together and makes the content easier to follow.
-- **Limited on-slide text.** Narration goes in the notes, so slides don't become walls of text.
-- **Replaced "relevant pictures" with original diagrams.** Pictures scraped from the web raise copyright issues and are often low quality.
-- **Required verified sources.** This reduces made-up claims and gives you a References slide.
-- **Added a knowledge check and next-video teaser.** These improve learner engagement.
-
-You can adapt this for the rest of your modules by changing the topic list, objective, and video number. If you tell me which recording tool you plan to use, I can also tweak the script format, for example by adding pause cues or on-screen click markers.
+If you tell me which tool you'll use (for example Synthesia, HeyGen, or Pictory), I can tailor the wording to that platform's input style.
