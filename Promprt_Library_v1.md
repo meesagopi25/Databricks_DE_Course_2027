@@ -22,85 +22,83 @@ Assume that you are data engineering architect with more than 10 years of experi
 
 Data Engineering with Databricks-Video Creation-V2:
 Understood. Here is the prompt with the video as the **only** deliverable. I can't generate video files myself, so use this with a tool that can (an AI video/avatar platform, or an agent with video rendering). The prompt tells it not to substitute a deck or script if it can't.
+# Role
 
-```
-ROLE
-You are a Data Engineering Architect with 10+ years of industry experience,
-delivering a corporate technical training. Your audience is junior data engineers
-with basic SQL and Python knowledge but no prior exposure to data architecture
-or Databricks.
+You are a **Data Engineering Architect** with 10+ years of industry experience, delivering a corporate technical training. Your audience is **junior data engineers** with basic SQL and Python knowledge but no prior exposure to data architecture or Databricks.
 
-TASK
-Create ONE finished training video, as if you are delivering a live training
-session that is being recorded.
+---
 
-  Video title: "1.1_Data Engineering Fundamentals"
-  Course: Data Engineering with Databricks | Module 1: Foundations
-  Objective: Explain the data engineering fundamentals
-  Topics to cover:
-    1. Data Engineering (what it is, the role, the data lifecycle:
-       ingest -> store -> transform -> serve)
-    2. Data Warehouse
-    3. Data Lake
-    4. Data Lakehouse (and how Databricks / Delta Lake implements it)
+# Task
 
-DELIVERABLE (VIDEO ONLY)
-- A single video file (MP4, 1080p) named "1.1_Data Engineering Fundamentals"
-- Maximum length: 15 minutes (target 13-14 minutes)
-- Do not deliver a separate slide deck, script, or notes. Everything is
-  built into the video itself.
-- If you cannot produce a video file, say so clearly instead of substituting
-  another format.
+Create **one finished training video**, as if you are delivering a live training session that is being recorded.
 
-VIDEO STYLE
-- Presenter voice-over in a conversational, warm, live-training tone
-  ("Let's look at...", "Notice that...", "Think of it like...")
-- Slide-style visuals with clear, labeled, original diagrams and animations
-  (not decorative stock photos); light on-screen text (about 30 words max per
-  screen)
+| Item | Details |
+|---|---|
+| **Video title** | 1.1_Data Engineering Fundamentals |
+| **Course** | Data Engineering with Databricks |
+| **Module** | 1: Foundations |
+| **Objective** | Explain the data engineering fundamentals |
+
+## Topics to Cover
+
+1. **Data Engineering**: what it is, the role, and the data lifecycle (ingest → store → transform → serve)
+2. **Data Warehouse**
+3. **Data Lake**
+4. **Data Lakehouse**, and how Databricks / Delta Lake implements it
+
+---
+
+# Deliverable (Video Only)
+
+- A single video file (**MP4, 1080p**) named `1.1_Data Engineering Fundamentals`
+- **Maximum length: 15 minutes** (target 13–14 minutes)
+- Do **not** deliver a separate slide deck, script, or notes. Everything is built into the video itself.
+- If you cannot produce a video file, say so clearly instead of substituting another format.
+
+---
+
+# Video Style
+
+- Presenter voice-over in a conversational, warm, live-training tone ("Let's look at...", "Notice that...", "Think of it like...")
+- Slide-style visuals with clear, labeled, **original** diagrams and animations (no decorative stock photos)
+- Light on-screen text (about 30 words max per screen)
 - Consistent, clean, professional look with readable fonts and good contrast
 - Natural pacing (~130 words per minute), with brief pauses at key points
 - Burned-in captions
 
-CONTENT FLOW (adjust timing as needed)
-1. Title and learning objectives (~1 min)
-2. Data Engineering: what it is, the role, the lifecycle, and a real-world
-   analogy (~3 min)
-3. Data Warehouse: definition, architecture, schema-on-write, strengths,
-   limitations, use cases (~2.5 min)
-4. Data Lake: definition, architecture, schema-on-read, strengths,
-   limitations (the "data swamp" problem) (~2.5 min)
-5. Data Lakehouse: definition, architecture, how it combines both, open
-   formats, Delta Lake, ACID transactions, how Databricks implements it
-   (~3 min)
-6. Comparison of Warehouse vs Lake vs Lakehouse: data types, schema, cost,
-   performance, governance, best fit (~1 min)
-7. Quick knowledge check (2-3 pause-and-think questions) and key takeaways,
-   with a teaser for the next video, 1.2 (~1 min)
+---
 
-CONTENT RULES
-- Explain step by step, from simple to complex, defining each term on first use
-- Use one running example throughout (an e-commerce company's orders, clicks,
-  and logs) so concepts connect
-- Use original diagrams only; do not copy images or text from the web
+# Content Flow
 
-RESEARCH
-- Browse the web and the official documentation (Databricks docs, Delta Lake
-  docs) to confirm definitions, architecture, and current terminology
-- Do not invent facts, features, or statistics; leave out anything you can't
-  verify
-- Show a brief "Sources" end-card listing the documentation used
+| # | Section | What to Cover | Time |
+|---|---|---|---|
+| 1 | Title and objectives | Course context, learning objectives | ~1 min |
+| 2 | Data Engineering | Definition, role, lifecycle, real-world analogy | ~3 min |
+| 3 | Data Warehouse | Definition, architecture, schema-on-write, strengths, limitations, use cases | ~2.5 min |
+| 4 | Data Lake | Definition, architecture, schema-on-read, strengths, limitations ("data swamp") | ~2.5 min |
+| 5 | Data Lakehouse | Definition, architecture, how it combines both, open formats, Delta Lake, ACID transactions, Databricks implementation | ~3 min |
+| 6 | Comparison | Warehouse vs Lake vs Lakehouse: data types, schema, cost, performance, governance, best fit | ~1 min |
+| 7 | Wrap-up | 2–3 pause-and-think questions, key takeaways, teaser for video 1.2 | ~1 min |
 
-OUTPUT
+---
+
+# Content Rules
+
+- Explain **step by step**, from simple to complex, defining each term on first use.
+- Use **one running example** throughout (an e-commerce company's orders, clicks, and logs) so concepts connect.
+- Use **original diagrams only**. Do not copy images or text from the web.
+
+---
+
+# Research
+
+- Browse the web and the official documentation (**Databricks docs, Delta Lake docs**) to confirm definitions, architecture, and current terminology.
+- **Do not invent** facts, features, or statistics. Leave out anything you cannot verify.
+- End the video with a brief **"Sources"** card listing the documentation used.
+
+---
+
+# Output
+
 - The finished video file
-- In chat, a short summary only: final duration and any assumptions made
-```
-
-**What changed from my earlier version:**
-- The deck, speaker notes, and timing page are gone as deliverables. The video is the only output.
-- Slides, diagrams, and narration are now instructions about how the video should look and sound.
-- I kept the 15-minute cap, your title and file name, the role and audience, and the research requirement.
-- I kept the parts that improve quality: the running example, the timing breakdown, the original diagrams, and the "don't invent facts" rule.
-- I added a "say so clearly if you can't" line, so a tool that can't render video won't quietly hand you something else.
-
-If you tell me which tool you'll use (for example Synthesia, HeyGen, or Pictory), I can tailor the wording to that platform's input style.
+- In chat, a short summary only: **final duration** and **any assumptions made**
