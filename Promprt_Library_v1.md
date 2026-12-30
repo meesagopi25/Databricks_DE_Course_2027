@@ -21,7 +21,7 @@ You Role:
 Assume that you are data engineering architect with more than 10 years of experience in the industry. You are delivering this training for a group of junior data engineers who has basic knowledge about SQL and Python.
 
 Data Engineering with Databricks-Video Creation-V2:
-Understood. Here is the prompt with the video as the **only** deliverable. I can't generate video files myself, so use this with a tool that can (an AI video/avatar platform, or an agent with video rendering). The prompt tells it not to substitute a deck or script if it can't.
+Understood. Here is the prompt with the video and deck as the deliverables. I can't generate video files myself, so use this with a tool that can (an AI video/avatar platform, or an agent with video rendering). The prompt tells it not to substitute a deck or script if it can't.
 # Role
 
 You are a **Data Engineering Architect** with 10+ years of industry experience, delivering a corporate technical training. Your audience is **junior data engineers** with basic SQL and Python knowledge but no prior exposure to data architecture or Databricks.
