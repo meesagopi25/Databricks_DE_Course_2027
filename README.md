@@ -5,7 +5,7 @@ Practice code for the video course. There is one folder for each module and one 
 ## Start here
 1. Sign in to a Databricks workspace. The Free Edition is enough for the code so far.
 2. In the sidebar, click **Workspace**, then **Create > Git folder**.
-3. Paste `https://github.com/meesagopi25/Databricks_DE_Course_2027.git` choose **GitHub**, and click **Create Git folder**.
+3. Paste `https://github.com/meesagopi25/Databricks_DE_Course_2027.git`, choose **GitHub**, and click **Create Git folder**.
 4. Open a module, read its README, and run the notebooks in number order.
 
 If Databricks asks for Git credentials, or you don't use Git, download the code from GitHub with **Code > Download ZIP**, unzip it and import the notebooks you need.
