@@ -14,7 +14,7 @@ If Databricks asks for Git credentials, or you don't use Git, download the code 
 | No. | Module | Objective | Code |
 |---|---|---|---|
 | 1 | [Foundations](01_Foundations/) | Explain data engineering, Spark and the lakehouse, and why Databricks is used | 1.3 ready |
-| 2 | [Databricks Setup and Workspace](02_Databricks_Setup_and_Workspace/) | Set up a workspace, navigate it and choose suitable compute | 2.1 ready |
+| 2 | [Databricks Setup and Workspace](02_Databricks_Setup_and_Workspace/) | Set up a workspace, navigate it and choose suitable compute | 2.1, 2.2 ready |
 | 3 | [Data Transformation with Spark SQL and PySpark](03_Data_Transformation_with_Spark_SQL_and_PySpark/) | Clean, combine and summarise data using SQL and PySpark | Planned |
 | 4 | [Delta Lake](04_Delta_Lake/) | Build reliable tables and manage their changes, history and layout | Planned |
 | 5 | [Data Ingestion and Loading](05_Data_Ingestion_and_Loading/) | Choose and build a suitable ingestion method for a given source | Planned |
