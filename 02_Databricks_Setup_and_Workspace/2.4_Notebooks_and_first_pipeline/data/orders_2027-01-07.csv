@@ -1,0 +1,6 @@
+order_id,customer_id,product,quantity,unit_price,order_date
+1012,C01,Bag,1,35.00,2027-01-07
+1013,C08,shoes,1,59.90,2027-01-07
+1014,C02,hat,,12.50,2027-01-07
+1015,C05, shoes,2,59.90,2027-01-07
+1015,C05, shoes,2,59.90,2027-01-07
